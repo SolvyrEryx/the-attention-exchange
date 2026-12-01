@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this working paper, please cite it as below."
+title: "The Attention Exchange: A market model of organic attention, the next publishing decision, and the firms that may organize around it"
+authors:
+  - name: IneffableBeast
+version: "2"
+url: "https://github.com/SolvyrEryx/the-attention-exchange/blob/main/the-attention-exchange-working-paper-v2.pdf"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: "The Attention Exchange: A market model of organic attention, the next publishing decision, and the firms that may organize around it"
+  authors:
+    - name: IneffableBeast
+  year: 2026
+  month: 11
+  version: "2"
+  url: "https://github.com/SolvyrEryx/the-attention-exchange"
